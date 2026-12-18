@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+snapshots/*.jpg
+data/features_demo.csv
+dataset/
+.DS_Store
